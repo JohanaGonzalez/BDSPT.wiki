@@ -1,5 +1,14 @@
-EXTENSIONES A ADD AL CREAR UN PROJECT
-![image](https://user-images.githubusercontent.com/53587040/162964829-a8fd2f6f-d201-4caf-b33b-510c7dc066c0.png)
+# EXTENSIONES A ADD AL CREAR UN PROJECT
 
+![image](https://user-images.githubusercontent.com/53587040/162964829-a8fd2f6f-d201-4caf-b33b-510c7dc066c0.png)
+![image](https://user-images.githubusercontent.com/53587040/162966970-13c68652-8bd5-45f7-9e1f-4acd73289f18.png)
+
+_**Para investigar**_
 LAZY INITIALIZATION
+
+## TIPS
+Sobrecarga de métodos - polimorfismo# 
+Es cuando tenemos un método tiene varias formas de implementación
+![image](https://user-images.githubusercontent.com/53587040/162965994-bf7f505f-93f1-43ae-8fcd-6f55ecf0a208.png)
+
 
