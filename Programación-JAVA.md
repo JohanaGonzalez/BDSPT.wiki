@@ -11,4 +11,6 @@ Sobrecarga de métodos - polimorfismo#
 Es cuando tenemos un método tiene varias formas de implementación
 ![image](https://user-images.githubusercontent.com/53587040/162965994-bf7f505f-93f1-43ae-8fcd-6f55ecf0a208.png)
 
+- inyección de dependencias: @Autowired   //anotacion cuando voy a instanciar un objeto
+
 
