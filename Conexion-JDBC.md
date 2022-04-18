@@ -12,3 +12,10 @@ postgresql
 ![image](https://user-images.githubusercontent.com/53587040/163844914-6ca79665-8e37-453d-912e-d74fd8949b50.png)
 en DB se visualizan las tablas
 4. clase de conexionDB y establecer la conexion
+5. descargar el driver
+![image](https://user-images.githubusercontent.com/53587040/163849695-8228e04d-54f7-4c18-9ede-e692e3d18d1e.png)
+https://codigoxules.org/conectar-postgresql-utilizando-driver-jdbc-java-postgresql-jdbc/
+clic derecho - OPen modul settin
+add dirver post
+![image](https://user-images.githubusercontent.com/53587040/163849938-3074d429-649d-4d3f-bd5d-045ee29de2e1.png)
+crear la Class conexion DB
