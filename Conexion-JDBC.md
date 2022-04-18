@@ -1,4 +1,5 @@
 1. settins
+
 ![image](https://user-images.githubusercontent.com/53587040/163844369-a3810e24-e4a5-4919-8628-5b69433aec74.png)
 
 add ignore
@@ -12,7 +13,8 @@ postgresql
 ![image](https://user-images.githubusercontent.com/53587040/163844914-6ca79665-8e37-453d-912e-d74fd8949b50.png)
 en DB se visualizan las tablas
 4. clase de conexionDB y establecer la conexion
-5. descargar el driver
+
+**5. descargar el driver**
 ![image](https://user-images.githubusercontent.com/53587040/163849695-8228e04d-54f7-4c18-9ede-e692e3d18d1e.png)
 https://codigoxules.org/conectar-postgresql-utilizando-driver-jdbc-java-postgresql-jdbc/
 clic derecho - OPen modul settin
