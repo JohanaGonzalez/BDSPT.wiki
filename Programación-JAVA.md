@@ -4,6 +4,15 @@ https://start.spring.io/
 ![image](https://user-images.githubusercontent.com/53587040/162964829-a8fd2f6f-d201-4caf-b33b-510c7dc066c0.png)
 ![image](https://user-images.githubusercontent.com/53587040/162966970-13c68652-8bd5-45f7-9e1f-4acd73289f18.png)
 
+Conexión directa a la base de datos mediante JDBC https://docs.oracle.com/javase/tutorial/jdbc/basics/connecting.html 
+Referencia general JPA https://www.objectdb.com/api/java/jpa 
+Documentación sobre Spring Data JPA https://spring.io/projects/spring-data-jpa 
+Spring Data https://docs.spring.io/spring-boot/docs/current/reference/html/data.html
+Propiedades disponibles para el application.properties https://docs.spring.io/spring-boot/docs/current/reference/html/application-properties.html 
+Referencia general sobre Spring Boot https://docs.spring.io/spring-boot/docs/current/reference/html/index.html 
+Diagrama de la práctica realizada hasta ahora
+![image](https://user-images.githubusercontent.com/53587040/163738950-ed2d9cb6-fb19-46c4-893f-65573156dcec.png)
+
 _**Para investigar**_
 LAZY INITIALIZATION
 
