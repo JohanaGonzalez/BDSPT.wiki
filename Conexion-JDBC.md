@@ -11,3 +11,4 @@ postgresql
 ![image](https://user-images.githubusercontent.com/53587040/163844651-438e428a-4242-4ffc-b0d6-2ab4bd2a4337.png)
 ![image](https://user-images.githubusercontent.com/53587040/163844914-6ca79665-8e37-453d-912e-d74fd8949b50.png)
 en DB se visualizan las tablas
+4. clase de conexionDB y establecer la conexion
