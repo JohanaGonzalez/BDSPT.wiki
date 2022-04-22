@@ -20,6 +20,9 @@ LAZY INITIALIZATION
 - Sobrecarga de métodos - polimorfismo# Es cuando tenemos un método tiene varias formas de implementación
 ![image](https://user-images.githubusercontent.com/53587040/162965994-bf7f505f-93f1-43ae-8fcd-6f55ecf0a208.png)
 ![image](https://user-images.githubusercontent.com/53587040/164049226-80ac4d45-6e58-45dc-a9fe-f4fb893785cf.png)
+Principios de programación
+- SOLID:S: Single responsibility principle: cada componente debe responder si y solo si a una sola responsabilidad
+- 
 
 - inyección de dependencias: @Autowired   //anotacion cuando voy a instanciar un objeto
 - **# LAS ANOTACIONES **viene reemplazando el XML 
