@@ -22,9 +22,14 @@ LAZY INITIALIZATION
 ![image](https://user-images.githubusercontent.com/53587040/164049226-80ac4d45-6e58-45dc-a9fe-f4fb893785cf.png)
 Principios de programación
 - SOLID:S: Single responsibility principle: cada componente debe responder si y solo si a una sola responsabilidad
-- 
+
+**Patrones de diseño**
+kicks: facil lectura y facil mantenimiento
+draw: no se repita asi mismo 
+utilidad: si es estrategico, ya que se puede utilizar 
 
 - inyección de dependencias: @Autowired   //anotacion cuando voy a instanciar un objeto
 - **# LAS ANOTACIONES **viene reemplazando el XML 
 
 
+estructurales - creacionales - comportamiento
